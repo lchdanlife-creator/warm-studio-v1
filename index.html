@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Studio Lune</title>
+  <meta name="description" content="">
+
+  <!-- OG -->
+  <meta property="og:title" content="">
+  <meta property="og:description" content="">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts: Cormorant Garamond (display) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js"></script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+
+  <!-- ─── NAV ─────────────────────────────────── -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo" id="nav-logo">Studio Lune</a>
+
+      <!-- EDIT: 네비 링크 텍스트/href 수정 가능 -->
+      <ul class="nav__links">
+        <li><a href="#intro">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#contact" class="nav__cta">Contact</a></li>
+      </ul>
+
+      <button class="nav__hamburger" id="nav-hamburger" aria-label="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- Mobile menu -->
+    <div class="nav__mobile" id="nav-mobile">
+      <a href="#intro">About</a>
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+
+  <!-- ─── HERO ─────────────────────────────────── -->
+  <section class="hero" id="hero">
+    <div class="hero__inner">
+
+      <!-- Left: Text -->
+      <div class="hero__text">
+        <h1 class="hero__heading">
+          <span class="hero__line1" id="hero-line1"></span>
+          <span class="hero__line2" id="hero-line2"></span>
+        </h1>
+        <p class="hero__desc" id="hero-desc"></p>
+        <a href="#contact" class="btn" id="hero-cta"></a>
+      </div>
+
+      <!-- Right: Visual frame -->
+      <!-- EDIT: <img src="your-image.jpg" alt=""> 로 교체하면 실제 이미지 표시 -->
+      <div class="hero__visual">
+        <div class="hero__frame">
+          <div class="hero__placeholder">
+            <span class="hero__ph-label">Portfolio Image</span>
+          </div>
+        </div>
+
+        <!-- EDIT: 플로팅 배지 텍스트 수정 -->
+        <div class="hero__badge">
+          <span class="hero__badge-text">Est. 2020</span>
+          <span class="hero__badge-label">Creative Studio</span>
+        </div>
+
+        <!-- Decorative dots -->
+        <div class="hero__dot hero__dot--1"></div>
+        <div class="hero__dot hero__dot--2"></div>
+        <div class="hero__dot hero__dot--3"></div>
+      </div>
+    </div>
+
+    <div class="hero__scroll">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+
+  <!-- ─── INTRO ────────────────────────────────── -->
+  <!-- EDIT: 브랜드 소개 텍스트는 config.js > intro 수정 -->
+  <section class="intro reveal" id="intro">
+    <div class="intro__inner">
+      <div class="intro__label-wrap">
+        <span class="label" id="intro-label"></span>
+      </div>
+      <div class="intro__content">
+        <h2 class="intro__heading" id="intro-heading"></h2>
+        <p class="intro__body" id="intro-body"></p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ─── SERVICES ─────────────────────────────── -->
+  <!-- EDIT: 서비스 항목은 config.js > services.items 배열 수정 -->
+  <section class="services reveal" id="services">
+    <div class="services__inner">
+      <div class="services__header">
+        <span class="label" id="svc-label"></span>
+        <h2 class="services__heading" id="svc-heading"></h2>
+      </div>
+      <ul class="services__list" id="svc-list">
+        <!-- JS가 config.js에서 렌더링 -->
+      </ul>
+    </div>
+  </section>
+
+
+  <!-- ─── PHILOSOPHY ───────────────────────────── -->
+  <!-- EDIT: 인용구/철학 내용은 config.js > philosophy 수정 -->
+  <section class="philosophy reveal" id="philosophy">
+    <div class="philosophy__inner">
+      <span class="label label--light" id="phil-label"></span>
+      <blockquote class="philosophy__quote" id="phil-quote"></blockquote>
+      <p class="philosophy__author" id="phil-author"></p>
+      <p class="philosophy__body" id="phil-body"></p>
+    </div>
+  </section>
+
+
+  <!-- ─── WORK ─────────────────────────────────── -->
+  <!-- EDIT: 작업 항목은 config.js > work.items 수정
+       실제 이미지: .work__item-img-inner 안에 <img src="..."> 추가 후
+                    .work__item-img-ph <span> 제거 -->
+  <section class="work reveal" id="work">
+    <div class="work__inner">
+      <div class="work__header">
+        <span class="label" id="work-label"></span>
+        <h2 class="work__heading" id="work-heading"></h2>
+      </div>
+      <ul class="work__list" id="work-list">
+        <!-- JS가 config.js에서 렌더링 -->
+      </ul>
+    </div>
+  </section>
+
+
+  <!-- ─── CONTACT ──────────────────────────────── -->
+  <!-- EDIT: 연락처/이메일은 config.js > brand.email / contact 수정 -->
+  <section class="contact reveal" id="contact">
+    <div class="contact__inner">
+      <span class="label" id="contact-label"></span>
+      <h2 class="contact__heading">
+        <span id="contact-line1"></span>
+        <em id="contact-accent"></em>
+      </h2>
+      <p class="contact__desc" id="contact-desc"></p>
+
+      <form class="contact__form" id="contact-form" novalidate>
+        <div class="form__row">
+          <div class="form__field">
+            <label for="cf-name">Name</label>
+            <input type="text" id="cf-name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="form__field">
+            <label for="cf-email">Email</label>
+            <input type="email" id="cf-email" name="email" placeholder="your@email.com" required>
+          </div>
+        </div>
+        <div class="form__field">
+          <label for="cf-project">Tell us about your project</label>
+          <textarea id="cf-project" name="message" rows="5" placeholder="Share a little about what you're working on..." required></textarea>
+        </div>
+        <button type="submit" class="btn" id="contact-cta"></button>
+        <p class="contact__alt">
+          <span id="contact-alt-text"></span>
+          <a id="contact-email-link" href="#"></a>
+        </p>
+      </form>
+
+      <div class="contact__success" id="contact-success" hidden>
+        <p>Thank you. We'll be in touch soon.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ─── FOOTER ───────────────────────────────── -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <a href="#" class="footer__logo" id="footer-logo"></a>
+      <p class="footer__copy" id="footer-copy"></p>
+    </div>
+  </footer>
+
+</body>
+</html>
